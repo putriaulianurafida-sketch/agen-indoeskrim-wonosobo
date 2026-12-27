@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agen resmi penjualan es krim Indoeskrim di Wonosobo. Lihat katalog produk dan hubungi kami untuk pemesanan.">
+  <title>Agen Indoeskrim Wonosobo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="brand">
+    <span class="brand-mark">I</span>
+    <span>INDOESKRIM<small>WONOSOBO</small></span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="navMenu">
+    <a href="#home">Beranda</a>
+    <a href="#produk">Produk</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+  <a href="#produk" class="nav-button">Lihat Produk</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">AGEN INDOESKRIM WONOSOBO</span>
+    <h1>Kesegaran yang<br><span>Selalu Ada.</span></h1>
+    <p>
+      Temukan berbagai pilihan es krim favorit
+      untuk menemani setiap momen.
+      Melayani kebutuhan es krim di wilayah Wonosobo.
+    </p>
+    <div class="hero-actions">
+      <a href="#produk" class="btn-primary">Jelajahi Produk</a>
+      <a href="#kontak" class="btn-outline">Hubungi Kami</a>
+    </div>
+    <div class="hero-note">
+      <span></span> Melayani pemesanan dan pembelian
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card">
+      <img src="images/logo.png" alt="Logo Indoeskrim"
+           onerror="this.style.display='none'">
+      <div class="hero-placeholder">
+        <strong>INDOESKRIM</strong>
+        <span>Official Product Collection</span>
+      </div>
+    </div>
+    <div class="floating-label">AGEN WONOSOBO</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><strong>01</strong><span>Agen Wonosobo</span></div>
+  <div><strong>Fresh</strong><span>Produk Es Krim</span></div>
+  <div><strong>Easy</strong><span>Pemesanan Mudah</span></div>
+</section>
+
+<section class="products section" id="produk">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">OUR COLLECTION</span>
+      <h2>Temukan Favoritmu.</h2>
+      <p>Pilih produk yang kamu inginkan dari katalog kami.</p>
+    </div>
+    <div class="product-count" id="productCount">0 Produk</div>
+  </div>
+
+  <div class="search-wrap">
+    <input type="search" id="searchInput"
+      placeholder="Cari nama produk...">
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="filter active" data-category="Semua">Semua</button>
+    <button class="filter" data-category="Stick">Es Krim Stick</button>
+    <button class="filter" data-category="Espessia">Espessia</button>
+    <button class="filter" data-category="Sandwich">Sandwich</button>
+    <button class="filter" data-category="Lainnya">Lainnya</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="promo">
+  <div>
+    <span class="eyebrow">NEED AN ORDER?</span>
+    <h2>Ingin memesan<br>es krim favoritmu?</h2>
+    <p>Hubungi kami untuk informasi harga, ketersediaan produk, dan pemesanan.</p>
+  </div>
+  <a href="#kontak" class="btn-light">Hubungi Agen</a>
+</section>
+
+<section class="about section" id="tentang">
+  <div class="about-image">
+    <div class="about-decoration">I</div>
+    <span>INDOESKRIM<br>WONOSOBO</span>
+  </div>
+  <div class="about-content">
+    <span class="eyebrow">ABOUT OUR BUSINESS</span>
+    <h2>Melayani Wonosobo dengan sepenuh hati.</h2>
+    <p>
+      Agen Indoeskrim Wonosobo hadir untuk menyediakan
+      berbagai pilihan produk es krim bagi masyarakat.
+      Kami siap membantu kebutuhan pembelian dan
+      pemesanan produk Indoeskrim.
+    </p>
+    <a href="#kontak" class="text-link">Kenali dan hubungi kami →</a>
+  </div>
+</section>
+
+<section class="contact section" id="kontak">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>Hubungi Kami.</h2>
+      <p>Silakan hubungi kontak berikut untuk pemesanan dan informasi produk.</p>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <span class="contact-icon">01</span>
+      <h3>Admin</h3>
+      <p>Informasi produk dan pemesanan.</p>
+      <a id="adminLink" href="#" class="contact-button">Hubungi Admin</a>
+    </div>
+    <div class="contact-card">
+      <span class="contact-icon">02</span>
+      <h3>Suwardi</h3>
+      <p>Hubungi kontak Suwardi secara langsung.</p>
+      <a id="suwardiLink" href="#" class="contact-button">Hubungi Suwardi</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="#" class="brand footer-brand">
+    <span class="brand-mark">I</span>
+    <span>INDOESKRIM<small>WONOSOBO</small></span>
+  </a>
+  <p>© 2026 Agen Indoeskrim Wonosobo. All rights reserved.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
